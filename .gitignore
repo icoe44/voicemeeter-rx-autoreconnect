@@ -1,0 +1,3 @@
+# runtime log produced next to the watcher script
+rx-autoreconnect.log
+*.log
